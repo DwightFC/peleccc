@@ -1,0 +1,13 @@
+<h1 style="color:rgb(255, 248, 58)">School</h3>
+<ul>
+    {% for x in Achive%}
+        <li>
+            Name_Achivement: {{x.Name_Achivement}}<br>,
+            Event_Name: {{x.Event_Name}}<br>,
+            Event_Date: {{x.Event_Date}}<br>,
+            Significance: {{x.Significance}}<br>,
+            Event_Organizer: {{x.Event_Organizer}}<br>,
+     
+        </li>
+    {% endfor %}
+</ul>

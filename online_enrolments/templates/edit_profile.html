@@ -1,0 +1,7 @@
+<h2>Edit Profile</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">back</button>
+    <a href="{% url 'studentback' %}"><button type="submit">Save</button></a>
+</form>

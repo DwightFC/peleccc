@@ -1,0 +1,16 @@
+<h1 style="color:rgb(10, 20, 107)">Profiles</h1>
+<a href="{% url 'studentback' %}">add</a>
+<ul>
+    {% for x in proo%}
+    
+        <li>
+            <hr>
+            Profile ID: {{x.ProfileId}}<br>,
+            Name: {{x.Names}}<br>,
+            Mental Impairment: {{x.Mental_Impairment}}<br>,
+            Email: {{x.Email}}<br>,
+            Profile_pic: 404 img<br>,
+     
+        </li>
+    {% endfor %}
+</ul>

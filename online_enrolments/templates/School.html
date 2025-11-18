@@ -1,0 +1,13 @@
+<h1 style="color:rgb(247, 123, 7)"><b>School</b></h3>
+<ul>
+    {% for x in school%}
+        <li>
+            Elementary: {{x.Elementary}}<br>,
+            Highschool: {{x.Highschool}}<br>,
+            Senior_Highschool: {{x.Senior_Highschool}}<br>,
+            Address: {{x.Address}}<br>,
+            Year_graduate: {{x.Year_graduate}}<br>,
+     
+        </li>
+    {% endfor %}
+</ul>

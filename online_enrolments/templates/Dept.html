@@ -1,0 +1,13 @@
+<h1 style="color:rgb(24, 124, 164)" >Department</h1>
+<ul>
+    {% for x in DEPTs%}
+        <li>
+            DepartmentID: {{x.Department_Id}}<br>,
+            Department Code: {{x.Department_Code}}<br>,
+            Department Name: {{x.Department_Name}}<br>,
+            Department Head: {{x.Department_Head}}<br>,
+            Class_Year: {{x.Class_Year}}<br>,
+     
+        </li>
+    {% endfor %}
+</ul>

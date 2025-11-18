@@ -1,0 +1,13 @@
+<h1 style="color:rgb(149, 18, 88)">Profiles</h1>
+<ul>
+    {% for x in conn%}
+        <li>
+            Religion: {{x.Religion}}<br>,
+            Physical Impairment: {{x.Physical_Impairment}}<br>,
+            Mental_ mpairment: {{x.Mental_Impairment}}<br>,
+            Financial Situation: {{x.Financial_Situation}}<br>,
+            Age: {{x.Age}}<br>,
+     
+        </li>
+    {% endfor %}
+</ul>
